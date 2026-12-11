@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import {
-  ArrowDownLeft, ArrowUpRight, BadgeCheck, Bell, Building2, CalendarDays,
-  CheckCircle2, ChevronRight, CircleHelp, CreditCard, Download, FileText,
-  Home, LayoutDashboard, LogOut, Menu, MoreHorizontal, Plus, Receipt,
+  ArrowDownLeft, BadgeCheck, Bell, Building2, CalendarDays, Clock,
+  ChevronRight, CircleHelp, CreditCard, Download, FileText,
+  Home, LayoutDashboard, Menu, Receipt,
   Search, ShieldCheck, Users, Wallet, X,
 } from 'lucide-react';
 import { UnitSpotLogo } from '../brand/UnitSpotLogo';
@@ -12,12 +12,12 @@ type DemoTab = 'overview' | 'members' | 'payments' | 'expenses' | 'reports';
 const money = (amount: number) => `MK ${amount.toLocaleString('en-US')}`;
 
 const members = [
-  { name: 'Thoko Banda', initials: 'TB', room: 'Room 01', due: 125000, paid: 125000, status: 'Settled' },
-  { name: 'Peter Phiri', initials: 'PP', room: 'Room 02', due: 125000, paid: 100000, status: 'Part-paid' },
-  { name: 'Grace Mbewe', initials: 'GM', room: 'Room 03', due: 125000, paid: 125000, status: 'Settled' },
-  { name: 'Chisomo Zulu', initials: 'CZ', room: 'Room 04', due: 125000, paid: 75000, status: 'Part-paid' },
-  { name: 'Daniel Nkhoma', initials: 'DN', room: 'Room 05', due: 125000, paid: 125000, status: 'Settled' },
-  { name: 'Ruth Gondwe', initials: 'RG', room: 'Room 06', due: 125000, paid: 100000, status: 'Part-paid' },
+  { name: 'Thoko Banda', initials: 'TB', room: 'Room 01', due: 250000, paid: 250000, status: 'Settled' },
+  { name: 'Peter Phiri', initials: 'PP', room: 'Room 02', due: 250000, paid: 200000, status: 'Part-paid' },
+  { name: 'Grace Mbewe', initials: 'GM', room: 'Room 03', due: 250000, paid: 250000, status: 'Settled' },
+  { name: 'Chisomo Zulu', initials: 'CZ', room: 'Room 04', due: 250000, paid: 150000, status: 'Part-paid' },
+  { name: 'Daniel Nkhoma', initials: 'DN', room: 'Room 05', due: 250000, paid: 250000, status: 'Settled' },
+  { name: 'Ruth Gondwe', initials: 'RG', room: 'Room 06', due: 250000, paid: 150000, status: 'Part-paid' },
 ];
 
 const payments = [
@@ -184,4 +184,4 @@ export const DemoWorkspace: React.FC = () => {
   );
 };
 
-const ClockIcon = ({ className }: { className?: string }) => <MoreHorizontal className={className} />;
+const ClockIcon = ({ className }: { className?: string }) => <Clock className={className} />;
