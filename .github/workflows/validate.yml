@@ -19,6 +19,8 @@ jobs:
         uses: oven-sh/setup-bun@v2
       - name: Install locked dependencies
         run: bun install --frozen-lockfile
+      - name: Run unit and security regression tests
+        run: bun run tsx --test src/utils/*.test.ts
       - name: Type-check
         run: bun run lint
       - name: Build production app
