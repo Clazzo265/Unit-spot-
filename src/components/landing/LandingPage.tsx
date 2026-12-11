@@ -64,7 +64,7 @@ export const LandingPage: React.FC<{
       {/* Ambient top lighting for dark mode */}
       <div
         aria-hidden="true"
-        className="pointer-events-none fixed inset-x-0 top-0 h-[420px] opacity-0 dark:opacity-100 bg-[radial-gradient(ellipse_80%_60%_at_50%_-10%,rgba(59,130,246,0.18),rgba(139,92,246,0.08)_45%,transparent_80%)]"
+        className="pointer-events-none fixed inset-x-0 top-0 h-[420px] opacity-0 dark:opacity-100 bg-[radial-gradient(ellipse_80%_60%_at_50%_-10%,rgba(34,197,94,0.18),rgba(139,92,246,0.08)_45%,transparent_80%)]"
       />
 
       {/* Top Navbar (Strictly 3 zones: Brand | Navigation | Primary CTA + ThemeToggle) */}
@@ -159,7 +159,7 @@ export const LandingPage: React.FC<{
 
           <a
             href="?demo=1"
-            className="w-full sm:w-auto min-h-[48px] bg-blue-50 hover:bg-blue-100 dark:bg-blue-500/10 dark:hover:bg-blue-500/20 text-blue-700 dark:text-cyan-300 font-bold px-5 py-3.5 rounded-2xl text-sm border border-blue-200 dark:border-blue-500/30 transition-colors cursor-pointer inline-flex items-center justify-center whitespace-nowrap"
+            className="w-full sm:w-auto min-h-[48px] bg-blue-50 hover:bg-blue-100 dark:bg-blue-500/10 dark:hover:bg-blue-500/20 text-blue-700 dark:text-emerald-300 font-bold px-5 py-3.5 rounded-2xl text-sm border border-blue-200 dark:border-blue-500/30 transition-colors cursor-pointer inline-flex items-center justify-center whitespace-nowrap"
           >
             Explore interactive demo
           </a>
@@ -209,7 +209,7 @@ export const LandingPage: React.FC<{
       >
         <div className="max-w-6xl mx-auto px-4 sm:px-6">
           <div className="text-center max-w-2xl mx-auto mb-12">
-            <span className="text-xs font-bold uppercase tracking-wider text-[#B68915] dark:text-[#E5B93C]">
+            <span className="text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">
               Built for Every Circle
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-1.5">
@@ -247,7 +247,7 @@ export const LandingPage: React.FC<{
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div className="bg-white dark:bg-[#0D1424] p-6 rounded-2xl border border-slate-200 dark:border-slate-800">
             <div className="w-11 h-11 rounded-xl bg-amber-50 dark:bg-amber-500/10 border border-amber-200/60 dark:border-amber-500/20 flex items-center justify-center mb-4">
-              <Clock className="w-5 h-5 text-[#B68915] dark:text-[#E5B93C]" />
+              <Clock className="w-5 h-5 text-[#B68915] dark:text-emerald-400" />
             </div>
             <h3 className="font-bold text-base sm:text-lg text-slate-900 dark:text-white">
               Clear Partial Promises
