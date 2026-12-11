@@ -53,7 +53,7 @@ export const UnitSpotLogo: React.FC<LogoProps> = ({
   return (
     <div className={`${displayClass} items-center gap-2 sm:gap-2.5 select-none shrink-0 ${className}`.trim()}>
       <div
-        className={`relative ${iconSizes[size]} rounded-xl flex items-center justify-center font-bold shadow-xs transition-transform duration-200 group-hover:scale-105 bg-gradient-to-br from-[#0F172A] to-[#070B14] dark:from-[#16223D] dark:to-[#0B1222] border border-[#D5A52B]/50`}
+        className={`relative ${iconSizes[size]} rounded-xl flex items-center justify-center font-bold shadow-xs transition-transform duration-200 group-hover:scale-105 bg-gradient-to-br from-[#0F172A] to-[#070B14] dark:from-[#16223D] dark:to-[#0B1222] border border-[#22C55E]/50`}
         style={{
           boxShadow: '0 2px 10px rgba(0, 0, 0, 0.18)',
         }}
@@ -80,7 +80,7 @@ export const UnitSpotLogo: React.FC<LogoProps> = ({
             >
               <stop stopColor="#FFFFFF" />
               <stop offset="0.6" stopColor="#E2E8F0" />
-              <stop offset="1" stopColor="#D5A52B" />
+              <stop offset="1" stopColor="#22C55E" />
             </linearGradient>
             <linearGradient
               id={spotGradId}
@@ -90,7 +90,7 @@ export const UnitSpotLogo: React.FC<LogoProps> = ({
               y2="16.5"
               gradientUnits="userSpaceOnUse"
             >
-              <stop stopColor="#F5D061" />
+              <stop stopColor="#86EFAC" />
               <stop offset="1" stopColor="#D5A52B" />
             </linearGradient>
           </defs>
@@ -103,7 +103,7 @@ export const UnitSpotLogo: React.FC<LogoProps> = ({
             <span
               className={`font-extrabold ${textSizes[size]} tracking-tight ${wordmarkColorClass}`}
             >
-              Unit<span className="text-[#D5A52B]">Spot</span>
+              Unit<span className="text-[#22C55E]">Spot</span>
             </span>
           </div>
           <span className={`text-[9px] tracking-widest font-semibold uppercase mt-0.5 whitespace-nowrap ${subtitleColorClass}`}>

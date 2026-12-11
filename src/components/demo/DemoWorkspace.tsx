@@ -86,7 +86,7 @@ export const DemoWorkspace: React.FC = () => {
   return (
     <div className="min-h-screen bg-[#F4F7FC] text-slate-900 antialiased dark:bg-[#070D18] dark:text-slate-100">
       {showNotice && (
-        <div className="border-b border-blue-200 bg-blue-50 px-4 py-2.5 text-center text-[11px] font-semibold text-blue-900 dark:border-blue-900/60 dark:bg-blue-950/50 dark:text-blue-100">
+        <div className="border-b border-blue-200 bg-blue-50 px-4 py-2.5 text-center text-[11px] font-semibold text-blue-900 dark:border-blue-900/60 dark:bg-blue-950/50 dark:text-emerald-100">
           <span className="inline-flex items-center justify-center gap-2"><ShieldCheck className="h-3.5 w-3.5" /> DEMO MODE · Sample data only · No real payments or personal records</span>
           <button onClick={() => setShowNotice(false)} className="ml-3 inline-flex align-middle opacity-60 hover:opacity-100" aria-label="Dismiss demo notice"><X className="h-3.5 w-3.5" /></button>
         </div>
@@ -96,22 +96,22 @@ export const DemoWorkspace: React.FC = () => {
         <aside className="hidden w-64 shrink-0 flex-col border-r border-slate-200 bg-white px-4 py-5 dark:border-slate-800 dark:bg-[#0A1221] md:flex">
           <div className="px-2"><UnitSpotLogo size="md" /></div>
           <div className="mt-8 rounded-2xl border border-blue-100 bg-blue-50/70 p-3 dark:border-blue-900/50 dark:bg-blue-950/30">
-            <div className="text-[9px] font-bold uppercase tracking-[0.16em] text-blue-600 dark:text-blue-300">Demo group</div>
+            <div className="text-[9px] font-bold uppercase tracking-[0.16em] text-emerald-600 dark:text-emerald-300">Demo group</div>
             <div className="mt-1 font-bold text-slate-900 dark:text-white">Campus House 06</div>
             <div className="mt-1 text-[11px] text-slate-500 dark:text-slate-400">Shared accommodation · Rumphi</div>
-            <div className="mt-3 flex items-center justify-between text-[10px] text-slate-500"><span>6 members</span><span className="rounded-md bg-white px-2 py-1 font-mono font-bold text-blue-700 dark:bg-slate-900 dark:text-blue-300">US-DEMO06</span></div>
+            <div className="mt-3 flex items-center justify-between text-[10px] text-slate-500"><span>6 members</span><span className="rounded-md bg-white px-2 py-1 font-mono font-bold text-emerald-700 dark:bg-slate-900 dark:text-emerald-300">US-DEMO06</span></div>
           </div>
           <div className="mt-8 px-3 text-[9px] font-bold uppercase tracking-[0.16em] text-slate-400">Workspace</div>
           <nav className="mt-2 space-y-1">
             {nav.map(({ id, label, icon: Icon }) => (
-              <button key={id} onClick={() => changeTab(id)} className={`flex min-h-11 w-full items-center gap-3 rounded-xl px-3 text-left text-xs font-semibold transition ${tab === id ? 'bg-blue-600 text-white shadow-md shadow-blue-600/20' : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800/70'}`}>
+              <button key={id} onClick={() => changeTab(id)} className={`flex min-h-11 w-full items-center gap-3 rounded-xl px-3 text-left text-xs font-semibold transition ${tab === id ? 'bg-emerald-600 text-white shadow-md shadow-emerald-600/20' : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800/70'}`}>
                 <Icon className="h-4 w-4" />{label}
                 {id === 'payments' && <span className={`ml-auto rounded-full px-2 py-0.5 text-[9px] ${tab === id ? 'bg-white/20 text-white' : 'bg-amber-100 text-amber-800'}`}>1</span>}
               </button>
             ))}
           </nav>
           <div className="mt-auto rounded-2xl bg-slate-50 p-3 dark:bg-slate-900/70">
-            <div className="flex items-center gap-2"><div className="flex h-8 w-8 items-center justify-center rounded-full bg-blue-100 text-[10px] font-black text-blue-700 dark:bg-blue-900 dark:text-blue-200">DM</div><div><div className="text-xs font-bold">Demo Manager</div><div className="text-[10px] text-slate-500">Group administrator</div></div></div>
+            <div className="flex items-center gap-2"><div className="flex h-8 w-8 items-center justify-center rounded-full bg-emerald-100 text-[10px] font-black text-emerald-700 dark:bg-emerald-900 dark:text-emerald-200">DM</div><div><div className="text-xs font-bold">Demo Manager</div><div className="text-[10px] text-slate-500">Group administrator</div></div></div>
             <div className="mt-3 flex items-center gap-1.5 text-[10px] font-semibold text-emerald-700 dark:text-emerald-300"><BadgeCheck className="h-3.5 w-3.5" /> Preview workspace</div>
           </div>
         </aside>
@@ -126,7 +126,7 @@ export const DemoWorkspace: React.FC = () => {
             <div className="flex items-center gap-2 sm:gap-4">
               <span className="hidden items-center gap-1.5 rounded-full bg-emerald-50 px-3 py-1.5 text-[10px] font-bold text-emerald-700 dark:bg-emerald-400/10 dark:text-emerald-300 sm:inline-flex"><span className="h-1.5 w-1.5 rounded-full bg-emerald-500" /> Demo preview</span>
               <button className="relative rounded-xl p-2 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800" aria-label="Notifications"><Bell className="h-4 w-4" /><span className="absolute right-1.5 top-1.5 h-1.5 w-1.5 rounded-full bg-amber-500" /></button>
-              <div className="flex h-8 w-8 items-center justify-center rounded-full bg-gradient-to-br from-blue-600 to-cyan-400 text-[10px] font-black text-white">DM</div>
+              <div className="flex h-8 w-8 items-center justify-center rounded-full bg-gradient-to-br from-emerald-600 to-green-400 text-[10px] font-black text-white">DM</div>
             </div>
           </header>
 
@@ -134,16 +134,16 @@ export const DemoWorkspace: React.FC = () => {
 
           <div className="mx-auto max-w-6xl px-4 py-6 sm:px-7 sm:py-8">
             <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
-              <div><div className="mb-1 text-[10px] font-bold uppercase tracking-[0.16em] text-blue-600 dark:text-cyan-400">UNITSPOT WORKSPACE</div><h1 className="text-2xl font-black tracking-tight text-slate-950 dark:text-white sm:text-3xl">{heading[tab].title}</h1><p className="mt-1 text-xs text-slate-500 dark:text-slate-400">{heading[tab].subtitle}</p></div>
+              <div><div className="mb-1 text-[10px] font-bold uppercase tracking-[0.16em] text-emerald-600 dark:text-emerald-400">UNITSPOT WORKSPACE</div><h1 className="text-2xl font-black tracking-tight text-slate-950 dark:text-white sm:text-3xl">{heading[tab].title}</h1><p className="mt-1 text-xs text-slate-500 dark:text-slate-400">{heading[tab].subtitle}</p></div>
               <div className="flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2 text-[10px] font-semibold text-slate-500 dark:border-slate-800 dark:bg-[#0D1729] dark:text-slate-300"><CalendarDays className="h-3.5 w-3.5"/> December 2026 <ChevronRight className="h-3 w-3"/></div>
             </div>
 
-            <div className="mb-6 rounded-2xl border border-blue-100 bg-gradient-to-r from-[#102C65] via-[#174A9B] to-[#087EAC] p-5 text-white shadow-lg shadow-blue-950/10 sm:p-6">
+            <div className="mb-6 rounded-2xl border border-blue-100 bg-gradient-to-r from-[#064E3B] via-[#047857] to-[#16A34A] p-5 text-white shadow-lg shadow-blue-950/10 sm:p-6">
               <div className="flex flex-wrap items-start justify-between gap-4">
                 <div><div className="text-[10px] font-bold uppercase tracking-[0.16em] text-blue-100">Group collection progress</div><div className="mt-2 text-2xl font-black sm:text-3xl">{money(1250000)} <span className="text-xs font-medium text-blue-100">verified</span></div><div className="mt-1 text-[11px] text-blue-100">of {money(1500000)} contribution target</div></div>
                 <div className="rounded-xl border border-white/20 bg-white/10 px-3 py-2 text-right"><div className="text-[9px] font-bold uppercase tracking-wider text-blue-100">Collection rate</div><div className="text-2xl font-black">83.3%</div></div>
               </div>
-              <div className="mt-5 h-2 overflow-hidden rounded-full bg-white/20"><div className="h-full w-[83.3%] rounded-full bg-cyan-300"/></div>
+              <div className="mt-5 h-2 overflow-hidden rounded-full bg-white/20"><div className="h-full w-[83.3%] rounded-full bg-emerald-300"/></div>
               <div className="mt-2 flex justify-between text-[10px] text-blue-100"><span>MK 1.25M collected</span><span>MK 250K remaining</span></div>
             </div>
 
@@ -151,7 +151,7 @@ export const DemoWorkspace: React.FC = () => {
               <div className="grid grid-cols-2 gap-3 xl:grid-cols-4">
                 <Metric label="Verified contributions" value={money(1250000)} note="Across 6 group members" icon={Wallet} tone="bg-emerald-50 text-emerald-700 dark:bg-emerald-400/10 dark:text-emerald-300"/>
                 <Metric label="Approved expenses" value={money(420000)} note="4 recorded expenses" icon={Receipt} tone="bg-violet-50 text-violet-700 dark:bg-violet-400/10 dark:text-violet-300"/>
-                <Metric label="Available balance" value={money(830000)} note="Verified funds less expenses" icon={Building2} tone="bg-blue-50 text-blue-700 dark:bg-blue-400/10 dark:text-blue-300"/>
+                <Metric label="Available balance" value={money(830000)} note="Verified funds less expenses" icon={Building2} tone="bg-emerald-50 text-emerald-700 dark:bg-emerald-400/10 dark:text-emerald-300"/>
                 <Metric label="Awaiting verification" value={money(125000)} note="Not included in available balance" icon={ClockIcon} tone="bg-amber-50 text-amber-700 dark:bg-amber-400/10 dark:text-amber-300"/>
               </div>
               <div className="mt-6 grid gap-5 xl:grid-cols-[1.35fr_1fr]">
@@ -175,7 +175,7 @@ export const DemoWorkspace: React.FC = () => {
 
             {tab === 'reports' && <div className="grid gap-5 lg:grid-cols-2"><section className="rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-[#0D1729]"><h2 className="text-sm font-extrabold">Group financial summary</h2><p className="mt-1 text-[10px] text-slate-500">December 2026 · Sample figures</p><div className="mt-5 space-y-4">{[{label:'Verified contributions',value:1250000},{label:'Approved expenses',value:-420000},{label:'Available group balance',value:830000},{label:'Pending payment proofs',value:125000}].map(row=><div key={row.label} className="flex justify-between gap-3 border-b border-slate-100 pb-3 text-xs last:border-0 dark:border-slate-800"><span className="text-slate-500">{row.label}</span><strong className="tabular-nums">{row.value<0?'−':''}{money(Math.abs(row.value))}</strong></div>)}</div></section><section className="rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-[#0D1729]"><div className="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-50 text-blue-700 dark:bg-blue-400/10 dark:text-blue-300"><FileText className="h-5 w-5"/></div><h2 className="mt-4 text-sm font-extrabold">Export-ready records</h2><p className="mt-2 text-xs leading-relaxed text-slate-500">In the live workspace, authorised group administrators can prepare financial statements and transaction records for review.</p><div className="mt-4 flex items-center gap-2 rounded-xl border border-dashed border-slate-300 p-3 text-[10px] text-slate-500 dark:border-slate-700"><Download className="h-4 w-4"/> Export actions are disabled in this public demo.</div></section></div>}
 
-            <div className="mt-6 flex items-start gap-2 rounded-xl border border-slate-200 bg-white p-3 text-[10px] leading-relaxed text-slate-500 dark:border-slate-800 dark:bg-[#0D1729]"><CircleHelp className="mt-0.5 h-3.5 w-3.5 shrink-0 text-blue-500"/> This is a guided product preview with illustrative sample data. It is not a live group, does not accept payments, and does not change financial records.</div>
+            <div className="mt-6 flex items-start gap-2 rounded-xl border border-slate-200 bg-white p-3 text-[10px] leading-relaxed text-slate-500 dark:border-slate-800 dark:bg-[#0D1729]"><CircleHelp className="mt-0.5 h-3.5 w-3.5 shrink-0 text-emerald-500"/> This is a guided product preview with illustrative sample data. It is not a live group, does not accept payments, and does not change financial records.</div>
             <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-slate-200 pt-5 text-[10px] text-slate-400 dark:border-slate-800"><span>© 2026 UnitSpot · Shared Money. Clear Records. No Confusion.</span><a href={window.location.pathname} className="font-bold text-blue-600 hover:underline dark:text-cyan-400">Back to UnitSpot landing page</a></div>
           </div>
         </main>

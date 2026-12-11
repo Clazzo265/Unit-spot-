@@ -1,5 +1,72 @@
 @import "tailwindcss";
 
+/*
+ * UnitSpot brand system — evergreen.
+ * Re-map the existing accent utility families to one accessible green scale,
+ * so legacy screens inherit the same brand without brittle per-component hacks.
+ */
+@theme {
+  --color-blue-50: #f0fdf4;
+  --color-blue-100: #dcfce7;
+  --color-blue-200: #bbf7d0;
+  --color-blue-300: #86efac;
+  --color-blue-400: #4ade80;
+  --color-blue-500: #22c55e;
+  --color-blue-600: #16a34a;
+  --color-blue-700: #15803d;
+  --color-blue-800: #166534;
+  --color-blue-900: #14532d;
+  --color-blue-950: #052e16;
+
+  --color-cyan-50: #f0fdf4;
+  --color-cyan-100: #dcfce7;
+  --color-cyan-200: #bbf7d0;
+  --color-cyan-300: #86efac;
+  --color-cyan-400: #4ade80;
+  --color-cyan-500: #22c55e;
+  --color-cyan-600: #16a34a;
+  --color-cyan-700: #15803d;
+  --color-cyan-800: #166534;
+  --color-cyan-900: #14532d;
+  --color-cyan-950: #052e16;
+
+  --color-indigo-50: #f0fdf4;
+  --color-indigo-100: #dcfce7;
+  --color-indigo-200: #bbf7d0;
+  --color-indigo-300: #86efac;
+  --color-indigo-400: #4ade80;
+  --color-indigo-500: #22c55e;
+  --color-indigo-600: #16a34a;
+  --color-indigo-700: #15803d;
+  --color-indigo-800: #166534;
+  --color-indigo-900: #14532d;
+  --color-indigo-950: #052e16;
+
+  --color-violet-50: #f0fdf4;
+  --color-violet-100: #dcfce7;
+  --color-violet-200: #bbf7d0;
+  --color-violet-300: #86efac;
+  --color-violet-400: #4ade80;
+  --color-violet-500: #22c55e;
+  --color-violet-600: #16a34a;
+  --color-violet-700: #15803d;
+  --color-violet-800: #166534;
+  --color-violet-900: #14532d;
+  --color-violet-950: #052e16;
+
+  --color-purple-50: #f0fdf4;
+  --color-purple-100: #dcfce7;
+  --color-purple-200: #bbf7d0;
+  --color-purple-300: #86efac;
+  --color-purple-400: #4ade80;
+  --color-purple-500: #22c55e;
+  --color-purple-600: #16a34a;
+  --color-purple-700: #15803d;
+  --color-purple-800: #166534;
+  --color-purple-900: #14532d;
+  --color-purple-950: #052e16;
+}
+
 @custom-variant dark (&:where(.dark, .dark *));
 
 @layer base {
@@ -14,9 +81,9 @@
     --us-border: #E2E8F0;
     --us-text: #0F172A;
     --us-text-muted: #475569;
-    --us-accent: #2563EB;
-    --us-cyan: #0891B2;
-    --us-gold: #D5A52B;
+    --us-accent: #16A34A;
+    --us-cyan: #15803D;
+    --us-gold: #22C55E;
     color-scheme: light;
   }
 
@@ -27,9 +94,9 @@
     --us-border: rgba(148, 163, 184, 0.16);
     --us-text: #F1F5F9;
     --us-text-muted: #94A3B8;
-    --us-accent: #3B82F6;
-    --us-cyan: #22D3EE;
-    --us-gold: #E5B93C;
+    --us-accent: #22C55E;
+    --us-cyan: #4ADE80;
+    --us-gold: #86EFAC;
     color-scheme: dark;
   }
 
