@@ -158,6 +158,13 @@ export const LandingPage: React.FC<{
           </button>
 
           <a
+            href="?demo=1"
+            className="w-full sm:w-auto min-h-[48px] bg-blue-50 hover:bg-blue-100 dark:bg-blue-500/10 dark:hover:bg-blue-500/20 text-blue-700 dark:text-cyan-300 font-bold px-5 py-3.5 rounded-2xl text-sm border border-blue-200 dark:border-blue-500/30 transition-colors cursor-pointer inline-flex items-center justify-center whitespace-nowrap"
+          >
+            Explore interactive demo
+          </a>
+
+          <a
             href="#workflow"
             className="w-full sm:w-auto min-h-[48px] text-slate-700 dark:text-slate-300 hover:text-slate-950 dark:hover:text-white font-semibold px-4 py-3.5 rounded-2xl text-sm transition-colors cursor-pointer inline-flex items-center justify-center whitespace-nowrap"
           >
