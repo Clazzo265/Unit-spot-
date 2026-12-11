@@ -255,7 +255,7 @@ export default function App() {
       <div className="relative min-h-screen bg-[#F6F8FC] dark:bg-[#070B14] text-slate-900 dark:text-slate-100 flex flex-col justify-between p-4 sm:p-8 overflow-x-hidden">
         <div
           aria-hidden="true"
-          className="pointer-events-none fixed inset-x-0 top-0 h-[380px] opacity-0 dark:opacity-100 bg-[radial-gradient(ellipse_75%_55%_at_50%_-10%,rgba(59,130,246,0.22),rgba(139,92,246,0.1)_48%,transparent_80%)]"
+          className="pointer-events-none fixed inset-x-0 top-0 h-[380px] opacity-0 dark:opacity-100 bg-[radial-gradient(ellipse_75%_55%_at_50%_-10%,rgba(34,197,94,0.22),rgba(22,163,74,0.1)_48%,transparent_80%)]"
         />
 
         <header className="relative z-10 max-w-5xl w-full mx-auto flex items-center justify-between gap-2">
